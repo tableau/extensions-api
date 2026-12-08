@@ -8,6 +8,48 @@ description: What's new for each release of the Tableau Extensions API
 
 ---
 
+### Tableau Extensions API version 1.18.0
+
+*November 2026*
+
+* Tableau Extensions API library: `tableau.extensions.1.18.0.js` <br />(download or clone the Extensions API repository on [GitHub](https://github.com/tableau/extensions-api)). <br />
+
+* Workspace extensions in this release require Tableau Desktop 2026.3 or later. Data apps require Tableau Cloud. Download [Tableau Desktop](https://www.tableau.com/support/releases).
+
+What's new in this release:
+
+* Added support for workspace extensions. A workspace extension is a web app that runs at the Tableau application level. It stays available as you open, close, and switch workbooks, and it is not saved with the workbook. See [Get Started with Workspace Extensions](./workspaceext/trex_workspace_getstarted.md).
+
+* Added support for data apps. A data app is a dashboard or viz extension whose web resources are packaged with a workbook (`.twbx`) and hosted by Tableau. The app queries governed Tableau data at runtime as the viewing user. See [What are Tableau Data Apps?](./dataapps/trex_dataapp_overview.md).
+
+  * Added `DataSource.queryAsync` and `DataSource.readMetadataAsync` for running Headless BI (HBI) queries and reading HBI metadata directly from a data source. Both methods pass through to the VizQL Data Service and return the raw response payload. `queryAsync(query, options)` queries Tableau data by fields, aggregations, and filters.
+
+  * Added `Extensions.fetchAsync`, which makes an authenticated request to the Tableau REST API through the platform, subject to the site's allowed endpoints. Includes the `FetchOptions` and `FetchResponse` types.
+
+  * Site administrators control the allowed methods and paths on the **Packages** tab in site **Settings**. These methods do not grant additional data permissions. See [Manage Data Apps](./dataapps/trex_dataapp_manage.md) and [Data App security](./dataapps/trex_dataapp_security.md).
+
+* Other API surface changes:
+
+  * Added `Environment.theme`, the current viewer-controlled theme (`light` or `dark`).
+
+  * Added the `workspaceContent` namespace to `Extensions`, which gives workspace extensions access to the currently open workbook through `tableau.extensions.workspaceContent.workbook`. The `WorkspaceWorkbook` object exposes the workbook name, the active sheet, and the full list of sheets as `WorkspaceSheetInfo` entries.
+
+  * Added the `WorkbookChanged` and `ActiveSheetChanged` events to the `workspaceContent` namespace. They are raised when the open workbook changes or the active sheet switches.
+
+  * Added `sendMessageToExtensionAsync` to the UI namespace.
+
+  * Added positioning and sizing options to `DialogOptions`: `left`, `top`, `bottom`, `isResizable`, `isGlassTransparent`, `preservePosition`, and `preserveSize`.
+
+  * `ui.sendDialogMessageAsync` now returns the host Promise, so callers can observe delivery or rejection.
+
+  * Added `getFormattedExcelBookAsync` to `Dashboard`.
+
+  * Added `getImageAsync` to `DashboardObject`. The method is supported for dashboard objects of type Image.
+
+  * A method whose result is `false`, `0`, `''`, or `null` now resolves. The library dropped such a result as an empty reply, so the call never resolved.
+
+  * Fixed an "Enum Mapping not found for: month" error when a discrete MONTH date field is used on a worksheet's Marks card.
+
 ### Tableau Extensions API version 1.17.0
 
 *June 2026*
