@@ -4,11 +4,11 @@ description: Get started with Workspace Extensions
 tags: [Getting started]
 ---
 
-Starting in %coming_release% you can build **workspace extensions** — web apps that run at the Tableau application level and stay available as you open, close, and switch workbooks.
+Starting in %coming_release% you can build **workspace extensions** — web apps that run at the Tableau application level and stay available as you open, close, and switch workbooks. You can import a package that contains a workspace extension into Tableau Desktop or add a via the **Extension** > **Add Workspace Extension** file menu.
 
-This shows how to manually get a workspace extension running on **Tableau Desktop** by installing a manifest. The sample URL is a placeholder until you host the page.
+Studio users can also create their own workspace extension use natural language to prompt [Tableau Studio](%studio_dev_guide%) or the AI coding assistant of your choice to develop such apps that integrate with Tableau.
 
-You can also use natural language to prompt [Tableau Studio](%studio_dev_guide%), or the AI coding assistant of your choice, to create a workspace extension. You provide details like the audience, goal, data source, interactions, and visual style. An agent uses [Tableau MCP](https://tableau.github.io/tableau-mcp/docs/getting-started) to connect your data, write the application, and package and publish it to Tableau Cloud. Your coding assistant can use the [Tableau plugin](https://github.com/tableau/tableau-plugin) to enhance the Tableau MCP's authoring capabilities.
+This Page shows how to manually get a workspace extension running on **Tableau Desktop** by installing a manifest. The sample URL is a placeholder until you host the page.
 
 :::info
 
