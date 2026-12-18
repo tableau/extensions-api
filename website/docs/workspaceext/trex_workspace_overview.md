@@ -7,6 +7,8 @@ A workspace extension is a web app that lives at the Tableau *application* level
 
 That's the whole idea: these are tools you install, not content you save with a workbook.
 
+To install a workspace extension a user can either: select **File** > **Import Package**  or select **Extensions** > **Add Workspace Extension**  and select the workspace extension's `.trex` file from a known location.
+
 ---
 
 ## Components of a Tableau workspace extension
