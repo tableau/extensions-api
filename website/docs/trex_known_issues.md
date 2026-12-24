@@ -8,6 +8,12 @@ The following section describes some issues in the current release of the Extens
 For information about what is new or has changed in each release, see the [Release Notes for the Tableau Extensions API](./trex_release-notes.md).
 
 
+### Window-style dialogs fail in the local sandbox (tabextsandbox 1.18.1)
+
+With the local sandbox from `@tableau/tabextsandbox` 1.18.1 (started with `npx tabextsandbox` or `npm run start-sandbox`), a dialog opened with `DialogStyle.Window` fails with the message "This version of Tableau does not support sandboxed extensions." Modal and modeless dialogs are not affected. A fix is planned for the next release of `@tableau/tabextsandbox`.
+
+---
+
 ### Extensions that share the same identifiers will not load properly
 
 Each extension must be uniquely identified. If multiple extensions in a workbook share the same combination of URL, ID, and version number, the extension zones will not load properly. As a best practice, use unique identifiers for each viz or dashboard extension when creating the manifest file (.trex).

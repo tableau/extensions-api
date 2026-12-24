@@ -36,15 +36,9 @@ What's new in this release:
 
   * Added the `WorkbookChanged` and `ActiveSheetChanged` events to the `workspaceContent` namespace. They are raised when the open workbook changes or the active sheet switches.
 
-  * Added `sendMessageToExtensionAsync` to the UI namespace as a helper for messages from a dialog or side pane to their extension.
-
   * Added positioning and sizing options to `DialogOptions`: `left`, `top`, `bottom`, `isResizable`, `isGlassTransparent`, `preservePosition`, and `preserveSize`.
 
   * `ui.sendDialogMessageAsync` now returns the host Promise, so callers can observe delivery or rejection.
-
-  * Added `getFormattedExcelBookAsync` to `Dashboard`.
-
-  * Added `getImageAsync` to `DashboardObject`. The method is supported for dashboard objects of type Image.
 
   * A method whose result is `false`, `0`, `''`, or `null` now resolves. The library dropped such a result as an empty reply, so the call never resolved.
 
