@@ -1,0 +1,89 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest manifest-version="0.1" xmlns="http://www.tableau.com/xml/extension_manifest">
+  <worksheet-extension id="com.everlastingstudio.viz.ibcs.variance" extension-version="1.0.0">
+    <default-locale>en_US</default-locale>
+    <name resource-id="name"/>
+    <description>IBCS-compliant Actual vs Plan bar, variance pin, and waterfall bridge charts for Tableau.</description>
+    <author name="Everlasting Data Labs" organization="Everlasting Data Labs" website="https://viz.cuhuuhoang.com/support"/>
+    <min-api-version>1.12</min-api-version>
+    <source-location>
+      <url>https://viz.cuhuuhoang.com/ibcs-variance/</url>
+    </source-location>
+    <icon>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</icon>
+    <context-menu>
+      <configure-context-menu-item />
+    </context-menu>
+    <encoding id="category">
+      <display-name resource-id="enc-category">Category</display-name>
+      <role-spec>
+        <role-type>discrete-dimension</role-type>
+        <role-type>discrete-measure</role-type>
+      </role-spec>
+      <fields max-count="1"/>
+      <encoding-icon token="text"/>
+      <tooltip resource-id="tip-category">Dimension or reporting line item (e.g., Region, P&amp;L Line, Business Unit)</tooltip>
+    </encoding>
+    <encoding id="actual">
+      <display-name resource-id="enc-actual">Actual</display-name>
+      <data-spec>
+        <data-type>numeric</data-type>
+      </data-spec>
+      <role-spec>
+        <role-type>continuous-measure</role-type>
+      </role-spec>
+      <fields max-count="1"/>
+      <encoding-icon token="metric"/>
+      <tooltip resource-id="tip-actual">Primary Actual (AC) numeric measure</tooltip>
+    </encoding>
+    <encoding id="comparison">
+      <display-name resource-id="enc-comparison">Plan / PY</display-name>
+      <data-spec>
+        <data-type>numeric</data-type>
+      </data-spec>
+      <role-spec>
+        <role-type>continuous-measure</role-type>
+      </role-spec>
+      <fields max-count="1"/>
+      <encoding-icon token="forecast"/>
+      <tooltip resource-id="tip-comparison">Comparison scenario measure: Budget (BU), Plan (PL), Forecast (FC), or Prior Year (PY)</tooltip>
+    </encoding>
+    <encoding id="group">
+      <display-name resource-id="enc-group">Group</display-name>
+      <role-spec>
+        <role-type>discrete-dimension</role-type>
+      </role-spec>
+      <fields max-count="1"/>
+      <encoding-icon token="level"/>
+      <tooltip resource-id="tip-group">Optional section header grouping (e.g., Americas / EMEA / APAC or Revenue / OPEX)</tooltip>
+    </encoding>
+  </worksheet-extension>
+  <resources>
+    <resource id="name">
+      <text locale="en_US">IBCS Variance</text>
+    </resource>
+    <resource id="enc-category">
+      <text locale="en_US">Category</text>
+    </resource>
+    <resource id="tip-category">
+      <text locale="en_US">Dimension or reporting line item (e.g., Region, P&amp;L Line, Business Unit)</text>
+    </resource>
+    <resource id="enc-actual">
+      <text locale="en_US">Actual</text>
+    </resource>
+    <resource id="tip-actual">
+      <text locale="en_US">Primary Actual (AC) numeric measure</text>
+    </resource>
+    <resource id="enc-comparison">
+      <text locale="en_US">Plan / PY</text>
+    </resource>
+    <resource id="tip-comparison">
+      <text locale="en_US">Comparison scenario measure: Budget (BU), Plan (PL), Forecast (FC), or Prior Year (PY)</text>
+    </resource>
+    <resource id="enc-group">
+      <text locale="en_US">Group</text>
+    </resource>
+    <resource id="tip-group">
+      <text locale="en_US">Optional section header grouping (e.g., Americas / EMEA / APAC or Revenue / OPEX)</text>
+    </resource>
+  </resources>
+</manifest>
