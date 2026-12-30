@@ -1,0 +1,85 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest manifest-version="0.1" xmlns="http://www.tableau.com/xml/extension_manifest">
+  <worksheet-extension id="com.everlastingstudio.viz.gantt.timeline" extension-version="1.0.0">
+    <default-locale>en_US</default-locale>
+    <name resource-id="name"/>
+    <description>Enterprise PMO Gantt chart with phase lanes, progress bars, milestones, and dependencies.</description>
+    <author name="Everlasting Data Labs" organization="Everlasting Data Labs" website="https://viz.cuhuuhoang.com/support"/>
+    <min-api-version>1.12</min-api-version>
+    <source-location>
+      <url>https://viz.cuhuuhoang.com/gantt-timeline/</url>
+    </source-location>
+    <icon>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</icon>
+    <context-menu>
+      <configure-context-menu-item />
+    </context-menu>
+    <encoding id="task">
+      <display-name resource-id="enc-task">Task</display-name>
+      <role-spec>
+        <role-type>discrete-dimension</role-type>
+      </role-spec>
+      <fields max-count="1"/>
+      <encoding-icon token="text"/>
+      <tooltip resource-id="tip-task">Task or milestone title</tooltip>
+    </encoding>
+    <encoding id="dates">
+      <display-name resource-id="enc-dates">Start &amp; End</display-name>
+      <data-spec>
+        <data-type>temporal</data-type>
+      </data-spec>
+      <fields max-count="2"/>
+      <encoding-icon token="grid"/>
+      <tooltip resource-id="tip-dates">Drop Start Date first and End Date second (single date renders a diamond milestone)</tooltip>
+    </encoding>
+    <encoding id="lane">
+      <display-name resource-id="enc-lane">Phase / Dep</display-name>
+      <role-spec>
+        <role-type>discrete-dimension</role-type>
+      </role-spec>
+      <fields max-count="2"/>
+      <encoding-icon token="level"/>
+      <tooltip resource-id="tip-lane">Optional Phase swimlane (1st field) and Predecessor task name for dependency arrows (2nd field)</tooltip>
+    </encoding>
+    <encoding id="progress">
+      <display-name resource-id="enc-progress">% Complete</display-name>
+      <data-spec>
+        <data-type>numeric</data-type>
+      </data-spec>
+      <role-spec>
+        <role-type>continuous-measure</role-type>
+      </role-spec>
+      <fields max-count="1"/>
+      <encoding-icon token="percentage"/>
+      <tooltip resource-id="tip-progress">Optional completion progress (supports 0-1 ratio or 0-100 percentage)</tooltip>
+    </encoding>
+  </worksheet-extension>
+  <resources>
+    <resource id="name">
+      <text locale="en_US">Gantt Timeline</text>
+    </resource>
+    <resource id="enc-task">
+      <text locale="en_US">Task</text>
+    </resource>
+    <resource id="tip-task">
+      <text locale="en_US">Task or milestone title</text>
+    </resource>
+    <resource id="enc-dates">
+      <text locale="en_US">Start &amp; End</text>
+    </resource>
+    <resource id="tip-dates">
+      <text locale="en_US">Drop Start Date first and End Date second (single date renders a diamond milestone)</text>
+    </resource>
+    <resource id="enc-lane">
+      <text locale="en_US">Phase / Dep</text>
+    </resource>
+    <resource id="tip-lane">
+      <text locale="en_US">Optional Phase swimlane (1st field) and Predecessor task name for dependency arrows (2nd field)</text>
+    </resource>
+    <resource id="enc-progress">
+      <text locale="en_US">% Complete</text>
+    </resource>
+    <resource id="tip-progress">
+      <text locale="en_US">Optional completion progress (supports 0-1 ratio or 0-100 percentage)</text>
+    </resource>
+  </resources>
+</manifest>

@@ -280,5 +280,31 @@
         "description": "Concatenates selected values from a filter and assigns the result, delimited by '|', to a parameter.",
         "source_code": "https://github.com/biplovkarna017/tableau-multiselect-parameter",
         "hostedTrexFileName": "MultiSelectParameter.trex"
+    },
+    {
+        "name": "IBCS Variance",
+        "website": "https://viz.cuhuuhoang.com/",
+        "author": "Everlasting Data Labs",
+        "github_username": "everlasting-data-labs",
+        "tags": [
+            "v_1.12",
+            "viz-extension"
+        ],
+        "description": "Tableau Viz Extension (Marks card) for IBCS-compliant Actual vs Plan bars, variance pins, and waterfall bridge charts. Summary-data only (100% client-side SVG). Free on Tableau Desktop and Tableau Public.",
+        "source_code": "",
+        "hostedTrexFileName": "IBCSVariance.trex"
+    },
+    {
+        "name": "Gantt Timeline",
+        "website": "https://viz.cuhuuhoang.com/",
+        "author": "Everlasting Data Labs",
+        "github_username": "everlasting-data-labs",
+        "tags": [
+            "v_1.12",
+            "viz-extension"
+        ],
+        "description": "Tableau Viz Extension (Marks card) for enterprise PMO Gantt schedules with phase lanes, progress bars, milestones, and finish-to-start dependencies. Summary-data only (100% client-side SVG). Free on Tableau Desktop and Tableau Public.",
+        "source_code": "",
+        "hostedTrexFileName": "GanttTimeline.trex"
     }
 ]
